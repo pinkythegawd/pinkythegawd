@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="470" viewBox="0 0 640 470" role="img" aria-label="How I work: build first, read docs second. Local-first — my tools run offline. Break it in a sandbox, not in production. Ship it, then polish it in public.">
+  <defs>
+    <pattern id="wgrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.03"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="470" fill="#0B0B0C"/>
+  <rect width="640" height="470" fill="url(#wgrid)"/>
+  <rect x="0.5" y="0.5" width="639" height="469" fill="none" stroke="#2A2A30"/>
+
+  <!-- header -->
+  <rect x="40" y="42" width="6" height="6" fill="#FF2E88"/>
+  <text x="58" y="51" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="15" letter-spacing="3" fill="#E6E6EA" font-weight="bold">HOW I WORK</text>
+  <text x="600" y="51" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13" letter-spacing="1" fill="#5A5A62" text-anchor="end">4 RULES</text>
+  <line x1="40" y1="76.5" x2="600" y2="76.5" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <path d="M40 76.5h8M44 72.5v8" stroke="#4A4A52" fill="none"/>
+  <path d="M592 76.5h8M596 72.5v8" stroke="#4A4A52" fill="none"/>
+
+  <!-- 01 -->
+  <g transform="translate(40,104)">
+    <text x="0" y="28" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="15" fill="#5A5A62">01</text>
+    <text x="42" y="28" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Build first, read docs second</text>
+    <text x="42" y="54" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" fill="#9A9AA0">The fastest way to understand a system is to poke it.</text>
+  </g>
+  <line x1="40" y1="172.5" x2="600" y2="172.5" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <!-- 02 -->
+  <g transform="translate(40,198)">
+    <text x="0" y="28" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="15" fill="#5A5A62">02</text>
+    <text x="42" y="28" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Local-first, always</text>
+    <text x="42" y="54" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" fill="#9A9AA0">My tools run offline — no cloud dependency, no waiting.</text>
+  </g>
+  <line x1="40" y1="266.5" x2="600" y2="266.5" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <!-- 03 -->
+  <g transform="translate(40,292)">
+    <text x="0" y="28" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="15" fill="#5A5A62">03</text>
+    <text x="42" y="28" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Break it in a sandbox</text>
+    <text x="42" y="54" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" fill="#9A9AA0">Experiments live in isolation, never in production.</text>
+  </g>
+  <line x1="40" y1="360.5" x2="600" y2="360.5" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <!-- 04 -->
+  <g transform="translate(40,386)">
+    <text x="0" y="28" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="15" fill="#5A5A62">04</text>
+    <text x="42" y="28" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Ship it, then polish in public</text>
+    <text x="42" y="54" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" fill="#9A9AA0">Done and visible beats perfect and private.</text>
+  </g>
+
+  <!-- pink pixels: progress dots on the right rail -->
+  <rect x="608" y="118" width="5" height="5" fill="#3A3A42"/>
+  <rect x="608" y="212" width="5" height="5" fill="#3A3A42"/>
+  <rect x="608" y="306" width="5" height="5" fill="#3A3A42"/>
+  <rect x="608" y="400" width="5" height="5" fill="#FF2E88"/>
+</svg>

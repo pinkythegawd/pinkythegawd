@@ -17,10 +17,7 @@
 
 **HOW I WORK**
 
-- build first, read docs second
-- local-first: my tools run offline
-- break it in a sandbox, not in production
-- ship it, then polish it in public
+<img src="workflow.svg" width="100%" alt="How I work — 01 Build first, read docs second. 02 Local-first, always — my tools run offline. 03 Break it in a sandbox, never in production. 04 Ship it, then polish in public."/>
 
 </td>
 </tr></table>
