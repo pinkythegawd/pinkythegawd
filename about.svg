@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="530" viewBox="0 0 1280 530" role="img" aria-label="I'm Mike, a developer and artist from Montreal, QC. Coder — shipping tools I actually use. Artist — design instinct in everything. Modder — PS5 and 3DS homebrew. Security explorer — firewalls, recon, OSINT.">
+  <defs>
+    <pattern id="agrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.03"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="530" fill="#0B0B0C"/>
+  <rect width="1280" height="530" fill="url(#agrid)"/>
+
+  <!-- lead paragraph -->
+  <g font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="26" fill="#C8C8CE">
+    <text x="64" y="66">I'm <tspan font-weight="700" fill="#FFFFFF">Mike</tspan> — a developer and artist from <tspan font-weight="700" fill="#FFFFFF">Montreal, QC</tspan>. I like problems that live</text>
+    <text x="64" y="102">between <tspan font-weight="700" fill="#FFFFFF">code and hardware</tspan>: consoles, firmwares, networks. I learn by building —</text>
+    <text x="64" y="138">every tool I ship started as something I wanted for myself.</text>
+  </g>
+
+  <!-- rules -->
+  <line x1="64" y1="170.5" x2="1216" y2="170.5" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <line x1="640.5" y1="192" x2="640.5" y2="506" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <line x1="64" y1="349.5" x2="1216" y2="349.5" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <g stroke="#4A4A52" stroke-width="1">
+    <path d="M634 170.5H646M640.5 164V177"/>
+    <path d="M58 170.5H70M64 164.5V176.5"/>
+    <path d="M1210 170.5H1222M1216 164.5V176.5"/>
+    <path d="M634 349.5H646M640.5 343V356"/>
+    <path d="M58 349.5H70M64 343.5V355.5"/>
+    <path d="M1210 349.5H1222M1216 343.5V355.5"/>
+  </g>
+
+  <!-- CELL A : CODER -->
+  <g transform="translate(64,196)">
+    <g fill="none" stroke="#8A8A92" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 8L4 15l7 7M23 8l7 7-7 7"/>
+    </g>
+    <rect x="26" y="2" width="5" height="5" fill="#FF2E88"/>
+    <text x="46" y="26" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14" letter-spacing="2" fill="#5A5A62">A</text>
+    <text x="0" y="70" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#FFFFFF">CODER</text>
+    <text x="0" y="102" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9A9AA0">Intermediate and climbing — I ship tools</text>
+    <text x="0" y="128" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9A9AA0">I actually use, not demos.</text>
+  </g>
+
+  <!-- CELL B : ARTIST -->
+  <g transform="translate(680,196)">
+    <g fill="none" stroke="#8A8A92" stroke-width="1.5">
+      <circle cx="20" cy="13" r="7"/>
+      <rect x="5" y="12" width="13" height="13"/>
+    </g>
+    <rect x="26" y="2" width="5" height="5" fill="#FF2E88"/>
+    <text x="46" y="26" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14" letter-spacing="2" fill="#5A5A62">B</text>
+    <text x="0" y="70" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#FFFFFF">ARTIST</text>
+    <text x="0" y="102" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9A9AA0">The design instinct shows up in everything</text>
+    <text x="0" y="128" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9A9AA0">I touch — interfaces included.</text>
+  </g>
+
+  <!-- CELL C : MODDER -->
+  <g transform="translate(64,355)">
+    <g fill="none" stroke="#8A8A92" stroke-width="1.5" stroke-linecap="round">
+      <rect x="9" y="9" width="16" height="16"/>
+      <path d="M13 9V4M21 9V4M13 30V25M21 30V25M9 13H4M9 21H4M30 13H25M30 21H25"/>
+    </g>
+    <rect x="26" y="2" width="5" height="5" fill="#FF2E88"/>
+    <text x="46" y="26" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14" letter-spacing="2" fill="#5A5A62">C</text>
+    <text x="0" y="70" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#FFFFFF">MODDER</text>
+    <text x="0" y="102" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9A9AA0">PS5 &amp; 3DS homebrew — I take machines apart,</text>
+    <text x="0" y="128" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9A9AA0">then leave something useful behind.</text>
+  </g>
+
+  <!-- CELL D : SECURITY EXPLORER -->
+  <g transform="translate(680,355)">
+    <g fill="none" stroke="#8A8A92" stroke-width="1.5" stroke-linecap="round">
+      <circle cx="17" cy="17" r="8"/>
+      <path d="M17 4V9M17 25V30M4 17H9M25 17H30"/>
+    </g>
+    <circle cx="17" cy="17" r="1.5" fill="#8A8A92"/>
+    <rect x="26" y="2" width="5" height="5" fill="#FF2E88"/>
+    <text x="46" y="26" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="14" letter-spacing="2" fill="#5A5A62">D</text>
+    <text x="0" y="70" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#FFFFFF">SECURITY EXPLORER</text>
+    <text x="0" y="102" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9A9AA0">Firewalls, recon, OSINT — novice by title,</text>
+    <text x="0" y="128" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="19" fill="#9A9AA0">obsessed in practice.</text>
+  </g>
+</svg>

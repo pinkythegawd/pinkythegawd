@@ -5,12 +5,7 @@
 
 ### <samp>01</samp> — WHO I AM
 
-I'm **Mike** — a developer and artist from **Montreal, QC**. I like problems that live between code and hardware: consoles, firmwares, networks. I learn by building — every tool I ship started as something I wanted for myself.
-
-- **Coder** — intermediate and climbing; I ship tools I actually use, not demos
-- **Artist** — the design instinct shows up in everything I touch, interfaces included
-- **Modder** — PS5 & 3DS homebrew; I pull machines apart to understand them, then leave something useful behind
-- **Security explorer** — firewalls, recon, phishing demos, OSINT — novice by title, obsessed in practice
+<p><img src="about.svg" width="1280" alt="I'm Mike, a developer and artist from Montreal, QC. A: CODER — intermediate and climbing, shipping tools I actually use. B: ARTIST — design instinct in everything I touch. C: MODDER — PS5 & 3DS homebrew. D: SECURITY EXPLORER — firewalls, recon, OSINT."/></p>
 
 <table><tr>
 <td width="58%" valign="top">
