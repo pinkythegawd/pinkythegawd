@@ -1,7 +1,7 @@
 <!-- MIKEPINKU — pinkythegawd · editorial/dark · accent #FF2E88 -->
 <p><img src="banner.svg" width="1280" alt="MIKEPINKU — console + security tooling"/></p>
 
-<samp>mikepinku@mtl:~$</samp> Montreal, QC · UTC-5 · building console + security tooling · open to collabs
+<p><img src="statusbar.svg" width="1280" alt="mikepinku@mtl:~$ Montreal, QC · UTC-5 · building console + security tooling · open to collabs"/></p>
 
 ### <samp>01</samp> — WHO I AM
 

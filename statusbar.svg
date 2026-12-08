@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="64" viewBox="0 0 1280 64" role="img" aria-label="mikepinku@mtl:~$ Montreal, QC, UTC-5, building console + security tooling, open to collabs">
+  <defs>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" y="0" fill="#FFFFFF" fill-opacity="0.03"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF2E88" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#FF2E88" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="64" fill="#0B0B0C"/>
+  <rect width="1280" height="64" fill="url(#glow)"/>
+  <rect width="1280" height="64" fill="url(#scan)"/>
+  <rect x="0.5" y="0.5" width="1279" height="63" fill="none" stroke="#2A2A30"/>
+  <g fill="#2E2E35">
+    <circle cx="24" cy="32" r="5"/>
+    <circle cx="40" cy="32" r="5"/>
+    <circle cx="56" cy="32" r="5"/>
+  </g>
+  <text x="84" y="39" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="19">
+    <tspan fill="#FF2E88" font-weight="bold">mikepinku@mtl:~$</tspan><tspan fill="#9A9AA0" xml:space="preserve"> </tspan><tspan fill="#C8C8CE">Montreal, QC · UTC-5 · building console + security tooling · open to collabs</tspan>
+  </text>
+  <rect x="1122" y="21" width="11" height="23" fill="#FFFFFF">
+    <animate attributeName="opacity" values="1;0" dur="1s" repeatCount="indefinite" calcMode="discrete"/>
+  </rect>
+  <text x="1250" y="39" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#5A5A62" text-anchor="end">LIVE</text>
+  <circle cx="1214" cy="35" r="2.5" fill="#FF2E88">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
