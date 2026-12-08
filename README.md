@@ -3,22 +3,11 @@
 
 <p><img src="statusbar.svg" width="1280" alt="mikepinku@mtl:~$ Montreal, QC · UTC-5 · building console + security tooling · open to collabs"/></p>
 
-### <samp>01</samp> — WHO I AM
-
 <p><img src="about.svg" width="1280" alt="I'm Mike, a developer and artist from Montreal, QC. A: CODER — intermediate and climbing, shipping tools I actually use. B: ARTIST — design instinct in everything I touch. C: MODDER — PS5 & 3DS homebrew. D: SECURITY EXPLORER — firewalls, recon, OSINT."/></p>
 
-<table><tr>
-<td width="58%" valign="top">
+<p><img src="whoami.svg" width="1280" alt="mikepinku@mtl:~$ whoami — name Mike MikePinku · location Montreal QC UTC-5 · personality intermediate coder, artist, modding maestro, hacking novice · obsession consoles firmware networks · open to collabs · dm mikepinkuofficial@gmail.com"/></p>
 
-<img src="whoami.svg" width="100%" alt="mikepinku@mtl:~$ whoami — name Mike MikePinku · location Montreal QC UTC-5 · personality intermediate coder, artist, modding maestro, hacking novice · obsession consoles firmware networks · open to collabs · dm mikepinkuofficial@gmail.com"/>
-
-</td>
-<td width="42%" valign="top">
-
-<img src="rules.svg" width="100%" alt="How I work — 01 Build first, read docs second. 02 Local-first, always — my tools run offline. 03 Break it in a sandbox, never in production. 04 Ship it, then polish in public."/>
-
-</td>
-</tr></table>
+<p><img src="rules.svg" width="1280" alt="How I work — 01 Build first, read docs second. 02 Local-first, always — my tools run offline. 03 Break it in a sandbox, never in production. 04 Ship it, then polish in public."/></p>
 
 ### <samp>02</samp> — STACK
 
