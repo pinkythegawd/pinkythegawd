@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="440" viewBox="0 0 820 440" role="img" aria-label="mikepinku@mtl:~$ whoami terminal card">
+  <defs>
+    <pattern id="scan2" width="4" height="3" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.03"/>
+    </pattern>
+    <linearGradient id="glow2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF2E88" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#FF2E88" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="440" rx="10" fill="#0B0B0C"/>
+  <rect width="820" height="440" rx="10" fill="url(#scan2)"/>
+  <rect width="820" height="440" rx="10" fill="url(#glow2)"/>
+  <rect x="0.5" y="0.5" width="819" height="439" rx="9.5" fill="none" stroke="#2A2A30"/>
+  <line x1="0" y1="48.5" x2="820" y2="48.5" stroke="#2A2A30"/>
+  <g fill="#2E2E35"><circle cx="26" cy="24" r="5"/><circle cx="42" cy="24" r="5"/><circle cx="58" cy="24" r="5"/></g>
+  <text x="410" y="29" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="16" fill="#FF2E88" text-anchor="middle" font-weight="bold">mikepinku@mtl:~$ whoami</text>
+  <g font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="23" xml:space="preserve">
+    <text x="60" y="106"><tspan fill="#9A9AA0">name ......... </tspan><tspan fill="#E6E6EA">Mike "MikePinku"</tspan></text>
+    <text x="60" y="148"><tspan fill="#9A9AA0">location ..... </tspan><tspan fill="#E6E6EA">Montreal, QC · UTC-5</tspan></text>
+    <text x="60" y="190"><tspan fill="#9A9AA0">personality .. </tspan><tspan fill="#E6E6EA">intermediate coder · artist</tspan></text>
+    <text x="60" y="232"><tspan fill="#9A9AA0">               </tspan><tspan fill="#E6E6EA">modding maestro · hacking novice</tspan></text>
+    <text x="60" y="274"><tspan fill="#9A9AA0">obsession .... </tspan><tspan fill="#E6E6EA">consoles, firmware, networks</tspan></text>
+    <text x="60" y="316"><tspan fill="#9A9AA0">open to ...... </tspan><tspan fill="#E6E6EA">collabs, ideas, weird problems</tspan></text>
+    <text x="60" y="358"><tspan fill="#9A9AA0">dm me ........ </tspan><tspan fill="#FF2E88" font-weight="bold">mikepinkuofficial@gmail.com</tspan></text>
+  </g>
+  <rect x="60" y="378" width="11" height="26" fill="#FF2E88">
+    <animate attributeName="opacity" values="1;0" dur="1s" repeatCount="indefinite" calcMode="discrete"/>
+  </rect>
+</svg>

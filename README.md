@@ -15,16 +15,7 @@ I'm **Mike** — a developer and artist from **Montreal, QC**. I like problems t
 <table><tr>
 <td width="58%" valign="top">
 
-```text
-mikepinku@mtl:~$ whoami
-name ......... Mike "MikePinku"
-location ..... Montreal, QC · UTC-5
-personality .. intermediate coder · artist
-               modding maestro · hacking novice
-obsession .... consoles, firmware, networks
-open to ...... collabs, ideas, weird problems
-dm me ........ mikepinkuofficial@gmail.com
-```
+<img src="whoami.svg" width="100%" alt="mikepinku@mtl:~$ whoami — name Mike MikePinku · location Montreal QC UTC-5 · personality intermediate coder, artist, modding maestro, hacking novice · obsession consoles firmware networks · open to collabs · dm mikepinkuofficial@gmail.com"/>
 
 </td>
 <td width="42%" valign="top">
