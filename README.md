@@ -5,7 +5,7 @@
 
 <p><img src="about.svg" width="1280" alt="I'm Mike, a developer and artist from Montreal, QC. A: CODER — intermediate and climbing, shipping tools I actually use. B: ARTIST — design instinct in everything I touch. C: MODDER — PS5 & 3DS homebrew. D: SECURITY EXPLORER — firewalls, recon, OSINT."/></p>
 
-<p><img src="whoami2.svg" width="1280" alt="mikepinku@mtl:~$ whoami — name Mike MikePinku · location Montreal QC UTC-5 · personality intermediate coder, artist · persona modding maestro, security explorer · obsession consoles firmware networks · open to collabs · dm mikepinkuofficial@gmail.com"/></p>
+<p><img src="whoami.svg" width="1280" alt="mikepinku@mtl:~$ whoami — name Mike MikePinku · location Montreal QC UTC-5 · personality intermediate coder, artist · persona modding maestro, security explorer · obsession consoles firmware networks · open to collabs · dm mikepinkuofficial@gmail.com"/></p>
 
 <p><img src="rules.svg" width="1280" alt="How I work — 01 Build first, read docs second. 02 Local-first, always — my tools run offline. 03 Break it in a sandbox, never in production. 04 Ship it, then polish in public."/></p>
 
@@ -19,8 +19,7 @@
 <sup>
 <a href="mailto:mikepinkuofficial@gmail.com">EMAIL</a> ·
 <a href="https://x.com/RealMikePinku">X</a> ·
-<a href="https://discord.gg/pYeTq3c2KN">DISCORD</a> ·
-<a href="https://mikepinku.carrd.co">SITE</a>
+<a href="https://discord.gg/pYeTq3c2KN">DISCORD</a>
 </sup>
 </p>
 
