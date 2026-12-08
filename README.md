@@ -20,13 +20,27 @@
 
 ### <samp>03</samp> — STACK
 
-<sup><code>Python · TypeScript · JavaScript · C# · Lua · Bash · HTML/CSS · Windows · Linux</code></sup>
+<p>
+<img src="https://img.shields.io/badge/Python-16181D?style=for-the-badge&logo=python&logoColor=EDEDEF" alt="Python"/>
+<img src="https://img.shields.io/badge/TypeScript-16181D?style=for-the-badge&logo=typescript&logoColor=EDEDEF" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript-16181D?style=for-the-badge&logo=javascript&logoColor=EDEDEF" alt="JavaScript"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/C%23-16181D?style=for-the-badge&logo=dotnet&logoColor=EDEDEF" alt="C#"/>
+<img src="https://img.shields.io/badge/Lua-16181D?style=for-the-badge&logo=lua&logoColor=EDEDEF" alt="Lua"/>
+<img src="https://img.shields.io/badge/Bash-16181D?style=for-the-badge&logo=gnubash&logoColor=EDEDEF" alt="Bash"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/HTML%2BCSS-16181D?style=for-the-badge&logo=html5&logoColor=EDEDEF" alt="HTML/CSS"/>
+<img src="https://img.shields.io/badge/Windows-16181D?style=for-the-badge&logoColor=EDEDEF" alt="Windows"/>
+<img src="https://img.shields.io/badge/Linux-16181D?style=for-the-badge&logo=linux&logoColor=EDEDEF" alt="Linux"/>
+</p>
 
 ### <samp>04</samp> — SIGNAL
 
 <table><tr>
-<td width="49%"><img src="https://github-readme-stats.vercel.app/api?username=pinkythegawd&show_icons=true&hide_border=true&theme=transparent&title_color=FF2E88&icon_color=FF2E88&text_color=9A9AA0" alt="GitHub stats" width="100%"/></td>
-<td width="49%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pinkythegawd&layout=compact&hide_border=true&theme=transparent&title_color=FF2E88&icon_color=FF2E88&text_color=9A9AA0" alt="Top languages" width="100%"/></td>
+<td width="49%"><img src="https://github-readme-stats-one-bice.vercel.app/api?username=pinkythegawd&show_icons=true&hide_border=true&theme=transparent&title_color=FF2E88&icon_color=FF2E88&text_color=9A9AA0" alt="GitHub stats" width="100%"/></td>
+<td width="49%"><img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=pinkythegawd&layout=compact&hide_border=true&theme=transparent&title_color=FF2E88&icon_color=FF2E88&text_color=9A9AA0" alt="Top languages" width="100%"/></td>
 </tr></table>
 
 <p align="center">
