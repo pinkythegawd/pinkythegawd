@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="MIKEPINKU mark">
-  <rect width="240" height="240" rx="16" fill="#0B0B0C"/>
-  <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" transform="translate(8,8)" id="tick"/>
+  <rect width="240" height="240" rx="20" fill="#0B0B0C"/>
   <g fill="none" stroke="#5A5A62" stroke-width="1.5">
-    <polygon points="120,48 185,85 185,155 120,192 55,155 55,85"/>
-    <rect x="102" y="106" width="12" height="12"/>
-    <rect x="126" y="106" width="12" height="12"/>
-    <rect x="114" y="82" width="12" height="12"/>
-    <rect x="114" y="130" width="12" height="12" fill="#3A3A42" stroke="none"/>
-    <rect x="138" y="82" width="12" height="12" fill="#3A3A42" stroke="none"/>
+    <polygon points="120,52 183,89 183,151 120,188 57,151 57,89"/>
+    <rect x="102" y="100" width="12" height="12"/>
+    <rect x="126" y="100" width="12" height="12"/>
+    <rect x="114" y="76" width="12" height="12"/>
+    <rect x="138" y="76" width="12" height="12"/>
+    <rect x="114" y="124" width="12" height="12" fill="#FFFFFF" fill-opacity="0.9" stroke="none"/>
   </g>
+  <text x="120" y="216" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11" letter-spacing="3" fill="#5A5A62" text-anchor="middle">MP — MTL</text>
 </svg>

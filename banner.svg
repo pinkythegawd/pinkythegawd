@@ -1,21 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="MIKEPINKU — console + security tooling">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="MIKEPINKU — console + security tooling, Montreal">
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
-      <circle cx="0" cy="0" r="1" fill="#FFFFFF" fill-opacity="0.04"/>
     </pattern>
   </defs>
   <rect width="1280" height="320" fill="#0B0B0C"/>
   <rect width="1280" height="320" fill="url(#grid)"/>
-  <text x="72" y="168" font-family="Helvetica Neue, Segoe UI, Arial, sans-serif" font-weight="800" font-size="92" letter-spacing="8" fill="#FFFFFF">MIKEPINKU</text>
-  <rect x="74" y="192" width="548" height="2" fill="#FF2E88"/>
-  <text x="74" y="232" font-family="SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="2" fill="#7A7A80">CONSOLE + SECURITY TOOLING — MONTREAL, QC</text>
+  <path d="M72 0V320 M1208 0V320" stroke="#FFFFFF" stroke-opacity="0.06" fill="none"/>
+  <path d="M72 320V304M88 320V312M104 320V312M120 320V312M136 320V312M152 320V312M168 320V312M184 320V312M200 320V304M216 320V312M232 320V312M248 320V312M264 320V312M280 320V312M296 320V312M312 320V312M328 320V304M344 320V312M360 320V312M376 320V312M392 320V312M408 320V312M424 320V312M440 320V312M456 320V304M472 320V312M488 320V312M504 320V312M520 320V312M536 320V312M552 320V312M568 320V312M584 320V304M600 320V312M616 320V312M632 320V312M648 320V312M664 320V312M680 320V312M696 320V312M712 320V304M728 320V312M744 320V312M760 320V312M776 320V312M792 320V312M808 320V312M824 320V312M840 320V304M856 320V312M872 320V312M888 320V312M904 320V312M920 320V312M936 320V312M952 320V312M968 320V304M984 320V312M1000 320V312M1016 320V312M1032 320V312M1048 320V312M1064 320V312M1080 320V312M1096 320V304M1112 320V312M1128 320V312M1144 320V312M1160 320V312M1176 320V312M1192 320V312M1208 320V312" stroke="#FFFFFF" stroke-opacity="0.10" fill="none" stroke-width="1"/>
+  <text x="86" y="46" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#6E6E76">MTL — 45.5019° N, 73.5674° W</text>
+  <text x="1194" y="46" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#6E6E76" text-anchor="end">PORTFOLIO / INDEX — 2026</text>
+  <text x="86" y="170" font-family="Inter, 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="96" letter-spacing="4" fill="#FFFFFF">MIKEPINKU</text>
+  <rect x="86" y="196" width="560" height="2" fill="#FF2E88"/>
+  <text x="86" y="236" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="16" fill="#7A7A80" textLength="400">CONSOLE + SECURITY TOOLING — MTL</text>
+  <rect x="494" y="220" width="10" height="21" fill="#FFFFFF">
+    <animate attributeName="opacity" values="1;0" dur="0.9s" repeatCount="indefinite" calcMode="discrete"/>
+  </rect>
+  <text x="1110" y="272" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="10" letter-spacing="2" fill="#5A5A62" text-anchor="middle">PS5 / 3DS / NET</text>
   <g fill="none" stroke="#5A5A62" stroke-width="1.5">
-    <polygon points="1096,96 1161,133 1161,207 1096,244 1031,207 1031,133"/>
-    <rect x="1078" y="154" width="12" height="12"/>
-    <rect x="1102" y="154" width="12" height="12"/>
-    <rect x="1090" y="130" width="12" height="12"/>
-    <rect x="1090" y="178" width="12" height="12" fill="#3A3A42" stroke="none"/>
-    <rect x="1114" y="130" width="12" height="12" fill="#3A3A42" stroke="none"/>
+    <polygon points="1096,84 1161,121 1161,195 1096,232 1031,195 1031,121"/>
+    <rect x="1076" y="144" width="12" height="12"/>
+    <rect x="1100" y="144" width="12" height="12"/>
+    <rect x="1088" y="120" width="12" height="12"/>
+    <rect x="1112" y="120" width="12" height="12"/>
+    <rect x="1088" y="168" width="12" height="12" fill="#FFFFFF" fill-opacity="0.9" stroke="none"/>
+    <rect x="1088" y="120" width="12" height="12" fill="#2E2E35" stroke="none"/>
   </g>
 </svg>

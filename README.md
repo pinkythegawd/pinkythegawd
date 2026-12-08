@@ -1,28 +1,28 @@
 <!-- MIKEPINKU — pinkythegawd · editorial/dark · accent #FF2E88 -->
 <p><img src="banner.svg" width="1280" alt="MIKEPINKU — console + security tooling"/></p>
 
-<h3><code>mikepinku@montreal:~$</code> Montreal, QC · UTC-5 · building console + security tooling · open to collabs</h3>
+<samp>mikepinku@mtl:~$</samp> Montreal, QC · UTC-5 · building console + security tooling · open to collabs
 
-<h3>WHAT I BUILD</h3>
+### <samp>01</samp> — WHAT I BUILD
 
-- **PS5 / 3DS homebrew & firmware tooling** — offline WebKit autoloaders, curated UniStore repositories
-- **Security tooling** — recon scanners, firewall simulation, phishing demos, OSINT
-- **Local-first media & file utilities** — converters, extractors, IPTV playlist builders
+- **Console homebrew & firmware tooling** — offline PS5 WebKit autoloaders · curated 3DS UniStore repositories
+- **Security tooling** — recon scanners · firewall simulation · phishing demos · OSINT
+- **Local-first media & file utilities** — converters · extractors · IPTV playlist builders
 
-<h3>SELECTED WORK</h3>
+### <samp>02</samp> — SELECTED WORK
 
 | repo | &nbsp; | language |
 |:--|:--|:--|
-| **[ps5-webkit-autoloader](https://github.com/pinkythegawd/ps5-webkit-autoloader)** | Offline PS5 WebKit exploit autoloader — no network required | <img src="assets/dot-js.svg" alt="JavaScript"/> JavaScript |
-| **[pinky-unistore](https://github.com/pinkythegawd/pinky-unistore)** | Curated UniStore feed for 3DS homebrew, served as one endpoint | <img src="assets/dot-lua.svg" alt="Lua"/> Lua |
-| **[fortigate-firewall-simulator](https://github.com/pinkythegawd/fortigate-firewall-simulator)** | FortiGate policy engine simulated in software — test rules before production | <img src="assets/dot-cs.svg" alt="C#"/> C# |
-| **[stm-live-radar](https://github.com/pinkythegawd/stm-live-radar)** | Recon scanner with live host radar and service fingerprinting | <img src="assets/dot-python.svg" alt="Python"/> Python |
+| **[ps5-webkit-autoloader ↗](https://github.com/pinkythegawd/ps5-webkit-autoloader)** | Offline PS5 WebKit autoloader — zero network, runs from cache | <img src="assets/dot-js.svg" alt="JavaScript"/> JavaScript |
+| **[pinky-unistore ↗](https://github.com/pinkythegawd/pinky-unistore)** | Curated 3DS UniStore feed — one endpoint, maintained daily | <img src="assets/dot-lua.svg" alt="Lua"/> Lua |
+| **[fortigate-firewall-simulator ↗](https://github.com/pinkythegawd/fortigate-firewall-simulator)** | FortiGate policy engine in software — test rules before production | <img src="assets/dot-cs.svg" alt="C#"/> C# |
+| **[stm-live-radar ↗](https://github.com/pinkythegawd/stm-live-radar)** | Recon scanner — live host radar, service fingerprinting | <img src="assets/dot-python.svg" alt="Python"/> Python |
 
-<h3>STACK</h3>
+### <samp>03</samp> — STACK
 
 <sup><code>Python · TypeScript · JavaScript · C# · Lua · Bash · HTML/CSS · Windows · Linux</code></sup>
 
-<h3>SIGNAL</h3>
+### <samp>04</samp> — SIGNAL
 
 <table><tr>
 <td width="49%"><img src="https://github-readme-stats.vercel.app/api?username=pinkythegawd&show_icons=true&hide_border=true&theme=transparent&title_color=FF2E88&icon_color=FF2E88&text_color=9A9AA0" alt="GitHub stats" width="100%"/></td>
