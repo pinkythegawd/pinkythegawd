@@ -15,8 +15,6 @@
 </td>
 <td width="42%" valign="top">
 
-**HOW I WORK**
-
 <img src="workflow.svg" width="100%" alt="How I work — 01 Build first, read docs second. 02 Local-first, always — my tools run offline. 03 Break it in a sandbox, never in production. 04 Ship it, then polish in public."/>
 
 </td>
