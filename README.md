@@ -11,12 +11,9 @@
 
 <p><img src="skills-matrix.svg" width="1280" alt="SKILLS: Python, TypeScript, JavaScript, C#, Lua, Bash, HTML/CSS, Windows, Linux."/></p>
 
-### <samp>02</samp> — SIGNAL
+<p><img src="https://github-readme-stats-one-bice.vercel.app/api?username=pinkythegawd&show_icons=true&hide_border=true&theme=transparent&title_color=FF2E88&icon_color=FF2E88&text_color=9A9AA0" alt="GitHub stats"/></p>
 
-<table><tr>
-<td width="49%"><img src="https://github-readme-stats-one-bice.vercel.app/api?username=pinkythegawd&show_icons=true&hide_border=true&theme=transparent&title_color=FF2E88&icon_color=FF2E88&text_color=9A9AA0" alt="GitHub stats" width="100%"/></td>
-<td width="49%"><img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=pinkythegawd&layout=compact&hide_border=true&theme=transparent&title_color=FF2E88&icon_color=FF2E88&text_color=9A9AA0" alt="Top languages" width="100%"/></td>
-</tr></table>
+<p><img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=pinkythegawd&layout=compact&hide_border=true&theme=transparent&title_color=FF2E88&icon_color=FF2E88&text_color=9A9AA0" alt="Top languages"/></p>
 
 <p align="center">
 <sup>
