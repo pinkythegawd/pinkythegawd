@@ -3,22 +3,43 @@
 
 <samp>mikepinku@mtl:~$</samp> Montreal, QC · UTC-5 · building console + security tooling · open to collabs
 
-### <samp>01</samp> — WHAT I BUILD
+### <samp>01</samp> — WHO I AM
 
-- **Console homebrew & firmware tooling** — offline PS5 WebKit autoloaders · curated 3DS UniStore repositories
-- **Security tooling** — recon scanners · firewall simulation · phishing demos · OSINT
-- **Local-first media & file utilities** — converters · extractors · IPTV playlist builders
+I'm **Mike** — a developer and artist from **Montreal, QC**. I like problems that live between code and hardware: consoles, firmwares, networks. I learn by building — every tool I ship started as something I wanted for myself.
 
-### <samp>02</samp> — SELECTED WORK
+- **Coder** — intermediate and climbing; I ship tools I actually use, not demos
+- **Artist** — the design instinct shows up in everything I touch, interfaces included
+- **Modder** — PS5 & 3DS homebrew; I pull machines apart to understand them, then leave something useful behind
+- **Security explorer** — firewalls, recon, phishing demos, OSINT — novice by title, obsessed in practice
 
-| repo | &nbsp; | language |
-|:--|:--|:--|
-| **[ps5-webkit-autoloader ↗](https://github.com/pinkythegawd/ps5-webkit-autoloader)** | Offline PS5 WebKit autoloader — zero network, runs from cache | <img src="assets/dot-js.svg" alt="JavaScript"/> JavaScript |
-| **[pinky-unistore ↗](https://github.com/pinkythegawd/pinky-unistore)** | Curated 3DS UniStore feed — one endpoint, maintained daily | <img src="assets/dot-lua.svg" alt="Lua"/> Lua |
-| **[fortigate-firewall-simulator ↗](https://github.com/pinkythegawd/fortigate-firewall-simulator)** | FortiGate policy engine in software — test rules before production | <img src="assets/dot-cs.svg" alt="C#"/> C# |
-| **[stm-live-radar ↗](https://github.com/pinkythegawd/stm-live-radar)** | Recon scanner — live host radar, service fingerprinting | <img src="assets/dot-python.svg" alt="Python"/> Python |
+<table><tr>
+<td width="58%" valign="top">
 
-### <samp>03</samp> — STACK
+```text
+mikepinku@mtl:~$ whoami
+name ......... Mike "MikePinku"
+location ..... Montreal, QC · UTC-5
+personality .. intermediate coder · artist
+               modding maestro · hacking novice
+obsession .... consoles, firmware, networks
+open to ...... collabs, ideas, weird problems
+dm me ........ mikepinkuofficial@gmail.com
+```
+
+</td>
+<td width="42%" valign="top">
+
+**HOW I WORK**
+
+- build first, read docs second
+- local-first: my tools run offline
+- break it in a sandbox, not in production
+- ship it, then polish it in public
+
+</td>
+</tr></table>
+
+### <samp>02</samp> — STACK
 
 <p>
 <img src="https://img.shields.io/badge/Python-16181D?style=for-the-badge&logo=python&logoColor=EDEDEF" alt="Python"/>
@@ -36,7 +57,7 @@
 <img src="https://img.shields.io/badge/Linux-16181D?style=for-the-badge&logo=linux&logoColor=EDEDEF" alt="Linux"/>
 </p>
 
-### <samp>04</samp> — SIGNAL
+### <samp>03</samp> — SIGNAL
 
 <table><tr>
 <td width="49%"><img src="https://github-readme-stats-one-bice.vercel.app/api?username=pinkythegawd&show_icons=true&hide_border=true&theme=transparent&title_color=FF2E88&icon_color=FF2E88&text_color=9A9AA0" alt="GitHub stats" width="100%"/></td>
@@ -55,8 +76,8 @@
 <p align="center"><img src="rule.svg" width="100%" height="20" alt=""/></p>
 
 <!--
-  PIN THESE REPOS (Settings → Pins): ps5-webkit-autoloader (flagship — the thing people actually run),
-  pinky-unistore (proves you operate live infrastructure, not just scripts),
-  fortigate-firewall-simulator (depth signal for security roles),
-  stm-live-radar (active/recon capability, current maintenance signal).
+  PIN THESE REPOS (Settings → Pins) — the README now leads with personality, so your pinned
+  row is where the project proof lives: ps5-webkit-autoloader (flagship, the thing people run),
+  pinky-unistore (live infrastructure, maintained daily), fortigate-firewall-simulator (security depth),
+  stm-live-radar (active recon, current maintenance signal).
 -->
