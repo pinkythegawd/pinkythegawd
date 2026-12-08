@@ -9,7 +9,7 @@
 
 <p><img src="rules.svg" width="1280" alt="How I work — 01 Build first, read docs second. 02 Local-first, always — my tools run offline. 03 Break it in a sandbox, never in production. 04 Ship it, then polish in public."/></p>
 
-<p><img src="skills.svg" width="1280" alt="SKILLS: Python, TypeScript, JavaScript, C#, Lua, Bash, HTML/CSS, Windows, Linux."/></p>
+<p><img src="skills-grid.svg" width="1280" alt="SKILLS: Python, TypeScript, JavaScript, C#, Lua, Bash, HTML/CSS, Windows, Linux."/></p>
 
 ### <samp>02</samp> — SIGNAL
 
