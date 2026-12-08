@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="MIKEPINKU — console + security tooling">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
+      <circle cx="0" cy="0" r="1" fill="#FFFFFF" fill-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" fill="#0B0B0C"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <text x="72" y="168" font-family="Helvetica Neue, Segoe UI, Arial, sans-serif" font-weight="800" font-size="92" letter-spacing="8" fill="#FFFFFF">MIKEPINKU</text>
+  <rect x="74" y="192" width="548" height="2" fill="#FF2E88"/>
+  <text x="74" y="232" font-family="SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="2" fill="#7A7A80">CONSOLE + SECURITY TOOLING — MONTREAL, QC</text>
+  <g fill="none" stroke="#5A5A62" stroke-width="1.5">
+    <polygon points="1096,96 1161,133 1161,207 1096,244 1031,207 1031,133"/>
+    <rect x="1078" y="154" width="12" height="12"/>
+    <rect x="1102" y="154" width="12" height="12"/>
+    <rect x="1090" y="130" width="12" height="12"/>
+    <rect x="1090" y="178" width="12" height="12" fill="#3A3A42" stroke="none"/>
+    <rect x="1114" y="130" width="12" height="12" fill="#3A3A42" stroke="none"/>
+  </g>
+</svg>

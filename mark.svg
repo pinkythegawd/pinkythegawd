@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="MIKEPINKU mark">
+  <rect width="240" height="240" rx="16" fill="#0B0B0C"/>
+  <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" transform="translate(8,8)" id="tick"/>
+  <g fill="none" stroke="#5A5A62" stroke-width="1.5">
+    <polygon points="120,48 185,85 185,155 120,192 55,155 55,85"/>
+    <rect x="102" y="106" width="12" height="12"/>
+    <rect x="126" y="106" width="12" height="12"/>
+    <rect x="114" y="82" width="12" height="12"/>
+    <rect x="114" y="130" width="12" height="12" fill="#3A3A42" stroke="none"/>
+    <rect x="138" y="82" width="12" height="12" fill="#3A3A42" stroke="none"/>
+  </g>
+</svg>
